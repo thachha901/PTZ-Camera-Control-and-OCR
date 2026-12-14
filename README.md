@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/35bb8335-c4f0-408a-9644-ba256eccc29b
-
 # PTZ Camera Control & Multi-Frame OCR System
 
 An automated, closed-loop **PTZ (Pan-Tilt-Zoom)** camera control and **OCR (Optical Character Recognition)** system that patrols monitoring zones, tracks targets, applies adaptive optical zoom, and extracts verified text in real time.
