@@ -42,3 +42,6 @@ PTZ-Camera-Control-and-OCR/
 ├── configs/    # System & camera configuration templates
 └── web_app.py  # Live monitoring & PTZ control dashboard
 ```
+
+## 5. Project Potential and Notes 
+This project has been updated recently and improved the latency way much faster, with both improvement in controlling the PTZ camera and also the time in OCR inference.
