@@ -45,3 +45,8 @@ PTZ-Camera-Control-and-OCR/
 
 ## 5. Project Potential and Notes 
 This project has been updated recently and improved the latency way much faster, with both improvement in controlling the PTZ camera and also the time in OCR inference.
+
+
+DM for work:
+Email: thachha901@gmail.com
+
