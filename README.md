@@ -43,10 +43,10 @@ PTZ-Camera-Control-and-OCR/
 └── web_app.py  # Live monitoring & PTZ control dashboard
 ```
 
-## 5. Project Potential and Notes 
-This project has been updated recently and improved the latency way much faster, with both improvement in controlling the PTZ camera and also the time in OCR inference.
+## 5. Recent Improvements
 
+Recent updates cut end-to-end latency, both in PTZ control response and in OCR inference time.
 
-DM for work:
-Email: thachha901@gmail.com
+## 6. Code Availability & Contact
 
+The full source code is not published in this repository. For a walkthrough, a live demo, or work inquiries, contact **thachha901@gmail.com**.
