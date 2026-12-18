@@ -8,7 +8,7 @@ An automated, closed-loop **PTZ (Pan-Tilt-Zoom)** camera control and **OCR (Opti
 
 https://github.com/user-attachments/assets/58e9d944-863d-4877-b4bd-e386746a2d2a
 
-
+Newer version is available there: https://drive.google.com/file/d/1BZcSbZaCSV-MtewIN-Ql5ZpV3i76Bu-q/view?usp=sharing
 ---
 
 ## 2. High-Level Pipeline
